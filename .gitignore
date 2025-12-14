@@ -1,0 +1,18 @@
+# macOS junk
+.DS_Store
+
+# Build directories
+cmake-build-*/
+build/
+CMakeFiles/
+CMakeCache.txt
+Testing/
+*.ninja
+.ninja_*
+
+# Compiled binaries
+xmpp_tictactoe
+*.out
+
+# CLion / IDE
+.idea/
